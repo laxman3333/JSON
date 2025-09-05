@@ -1,0 +1,25 @@
+{
+    "vlcTimeTracking": {
+        "DoneAction": null,
+        "ValidationStep": null,
+        "HandleErrors": null,
+        "ActivateFrameAgreementIP": null,
+        "FrameAgreementInputs": null,
+        "ExtractContractDetails": null
+    },
+    "vlcPersistentComponent": {},
+    "userTimeZone": null,
+    "userProfile": null,
+    "userName": null,
+    "userId": null,
+    "timeStamp": null,
+    "ContextId": null,
+    "ValidationStep": {
+        "ValidationMessage": null,
+        "AdditionalMessage": null,
+        "noDiscountsFound": null
+    },
+    "HandleErrors": {
+        "ErrorMessages": null
+    }
+} 
